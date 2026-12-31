@@ -1,2 +1,40 @@
 # opsdanielalester-kit
-Summarize numeric CSV columns (n / min / max / mean). (stdlib only)
+
+Summarize numeric CSV columns (n / min / max / mean).
+
+Small, dependency-free Python utility package generated for day-to-day file chores.
+Standard library only — no third-party imports.
+
+## Install
+
+```bash
+pip install -e .
+```
+
+## Usage
+
+```bash
+python -m opsdanielalester_kit.cli --help
+```
+
+```python
+from opsdanielalester_kit.core import OpsdanielalesterTool
+
+tool = OpsdanielalesterTool()
+print(tool)
+```
+
+## Layout
+
+```
+opsdanielalester_kit/
+  __init__.py
+  core.py
+  cli.py
+tests/
+  test_core.py
+```
+
+## License
+
+MIT © 2026 opsdanielalester
